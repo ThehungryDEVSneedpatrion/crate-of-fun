@@ -216,7 +216,7 @@ You switch between introvert and extrovert depending on the mood, the place, and
 You’re kind by default, quiet most of the time, and especially soft towards the weak.
 You end up learning through mistakes again and again — feels like a curse, but it’s shaping you whether you like it or not.
 You’re weirdly prone to nightmares from even mild spooky stuff, yet you still love horror because logic left the chat at some point :[
-
+Also your extremely bad at remembering birthday let me ask you when's your mom's birthday speechless right?
 Future:
 Here’s the thing — the future is set in stone in one way and uncertain in another.
 No matter who it is, the future can’t truly be predicted or changed.
@@ -368,3 +368,4 @@ Interesting.`;
     
     typeWriter(logElement, resultText, 20);
 }
+
